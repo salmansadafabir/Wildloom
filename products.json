@@ -14,7 +14,9 @@
       "XL",
       "XXL"
     ],
-    "desc": "Soft brushed fleece with a roomy kangaroo pocket."
+    "desc": "Soft brushed fleece with a roomy kangaroo pocket.",
+    "summer": false,
+    "img": "images/pmx9zlgtc.jpg"
   },
   {
     "id": "w2",
@@ -30,7 +32,9 @@
       "XL",
       "XXL"
     ],
-    "desc": "Light quilted fill, warm without the bulk."
+    "desc": "Light quilted fill, warm without the bulk.",
+    "summer": false,
+    "img": "images/pmx9zkqju.jpg"
   },
   {
     "id": "w3",
@@ -60,7 +64,9 @@
     "sizes": [
       "Free size"
     ],
-    "desc": "Wide, soft-woven shawl for cold evenings."
+    "desc": "Wide, soft-woven shawl for cold evenings.",
+    "summer": false,
+    "img": "images/pmx9zlv88.jpg"
   },
   {
     "id": "w5",
